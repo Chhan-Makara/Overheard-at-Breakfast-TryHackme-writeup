@@ -21,7 +21,7 @@ lambobytelotushotel@gmail.com <br>
 Okay now I try to search on Google of Gravata with link in bio: [gravatar.com/lambo] <br>
 <img width="707" height="290" alt="image" src="https://github.com/user-attachments/assets/87fcb8b9-7ece-4874-b82b-a10a55c0b6e4" /> <br>
 <img width="731" height="467" alt="image" src="https://github.com/user-attachments/assets/d9774c9a-e067-42b9-953b-7165ef056a44" /> <br>
-We can see it's encode like bas264: VEhNe1Mzy3JIVF9QcjBmaWwzW0g0c19iMzNuX0lkZW50aWZpZXI5 <br>
+We can see it's encode like base264: VEhNe1Mzy3JIVF9QcjBmaWwzW0g0c19iMzNuX0lkZW50aWZpZXI5 <br>
 So I use cyberchef to decode it.<br>
 <img width="1199" height="492" alt="image" src="https://github.com/user-attachments/assets/3e641a48-4db6-4297-8010-5e6f42a67cd7" /> <br>
 So the answer for this flag is : THM{S3creT_Pr0fil3_H4s_b33n_Ident1fi3d} <br>
